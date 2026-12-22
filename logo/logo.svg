@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#2a1208"/>
+      <stop offset=".55" stop-color="#120a08"/>
+      <stop offset="1" stop-color="#0b0b0d"/>
+    </radialGradient>
+    <linearGradient id="fire" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff2d55"/>
+      <stop offset=".45" stop-color="#ff5a1f"/>
+      <stop offset="1" stop-color="#ffb347"/>
+    </linearGradient>
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#ff5a1f"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#bg)"/>
+  <!-- flame -->
+  <g transform="translate(540 430)" filter="url(#glow)">
+    <path d="M0,-260 C40,-170 150,-110 150,30 C150,140 82,210 0,210 C-82,210 -150,140 -150,30 C-150,-40 -110,-80 -80,-120 C-70,-60 -40,-30 -10,-25 C-40,-110 -30,-200 0,-260 Z" fill="url(#fire)"/>
+    <!-- power symbol inside flame -->
+    <g fill="none" stroke="#0b0b0d" stroke-width="26" stroke-linecap="round">
+      <path d="M-52,8 A72,72 0 1,0 52,8"/>
+      <line x1="0" y1="-40" x2="0" y2="60"/>
+    </g>
+  </g>
+  <!-- wordmark -->
+  <text x="540" y="850" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="150" letter-spacing="-4" fill="#f4f1ec">Warm<tspan fill="url(#word)">Up</tspan></text>
+</svg>
